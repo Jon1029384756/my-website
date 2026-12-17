@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharks in Media</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sharks in Media</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="famous.html">Famous Sharks</a>
+    <a href="life.html">Shark Life</a>
+    <a href="media.html" aria-current="page">Sharks in Media</a>
+  </nav>
+  <main>
+    <section>
+      <h2>Movies</h2>
+      <p>Jaws, directed by Steven Spielberg and released in 1975, is one of the most famous examples of sharks in media and through its usage of a great white shark as a horror monster helped cause a lot of the fear and misconceptions around sharks and their danger.</p>
+      <button type="button" id="audio-btn" style="background:#1b4f7a;color:#fff;border:0;border-radius:6px;padding:0.5rem 1rem;font:inherit;cursor:pointer">Play audio</button>
+      <button type="button" id="audio-restart" style="background:#1b4f7a;color:#fff;border:0;border-radius:6px;padding:0.5rem 1rem;font:inherit;cursor:pointer;margin-left:0.5rem">Restart audio</button>
+      <audio id="audio1_1" src="images/audio1_1.mp3"></audio>
+      <img src="images/Image4_1.jpg" alt="Image4_1 placeholder">
+    </section>
+    <section>
+      <h2>Television</h2>
+      <p>For more general television, sharks can often appear to increase tension in water based scenarios, but outside of shows based in watery environments they can also appear in documentaries.</p>
+      <img src="images/Image4_2.jpg" alt="Image4_2 placeholder">
+    </section>
+    <section>
+      <h2>Books</h2>
+      <p>Jaws, written by Peter Benchley and released in 1974, one year before the movie, is of course the novel upon which the movie is based. It also helped shape a lot of the perception around sharks. Interestingly, the rights to make a movie based off of it were purchased before its publication, which is how the movie was able to be released so quickly after.</p>
+      <img src="images/Image4_3.jpg" alt="Image4_3 placeholder">
+    </section>
+  </main>
+  <footer>
+    <p>[Your name] - [Class name]</p>
+  </footer>
+  <script>
+    var a = document.getElementById("audio1_1");
+    var b = document.getElementById("audio-btn");
+    b.addEventListener("click", function () {
+      if (a.paused) { a.play(); b.textContent = "Pause audio"; }
+      else { a.pause(); b.textContent = "Play audio"; }
+    });
+    document.getElementById("audio-restart").addEventListener("click", function () {
+      a.currentTime = 0;
+      a.play();
+      b.textContent = "Pause audio";
+    });
+    a.addEventListener("ended", function () { b.textContent = "Play audio"; });
+  </script>
+</body>
+</html>
